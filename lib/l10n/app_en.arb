@@ -1,0 +1,710 @@
+{
+    "@@locale": "en",
+    "welcomeBack": "Welcome Back!",
+    "loginToContinue": "Log in to continue your journey.",
+    "emailLabel": "Email",
+    "passwordLabel": "Password",
+    "loginButton": "LOGIN",
+    "forgotPassword": "Forgot Password?",
+    "dontHaveAccount": "Don't have an account?",
+    "signUp": "Sign Up",
+    "selectLanguage": "Select Language",
+    "continueWith": "OR CONTINUE WITH",
+    "selectLanguageLevel": "Select Your Language Level",
+    "freeUserLevelLock": "Free users are locked to Beginner level. Upgrade to Premium for higher difficulty!",
+    "freeUserLanguageLimit": "Free users are limited to one language. Upgrade to Premium for unlimited languages!",
+    "upgradeToPremium": "Upgrade to Premium",
+    "cancel": "Cancel",
+    "upgrade": "Upgrade",
+    "resumeLessons": "Resume Lessons",
+    "resumeLessonsSubtitle": "Pick up right where you left off in your solo lessons.",
+    "deactivateTopic": "Deactivate Topic",
+    "deactivateTopicSubtitle": "Pause your progress and remove this from active study.",
+    "areYouSure": "Are you sure?",
+    "removeTopicConfirm": "This will remove '{topic}' from your active study list. You can reactivate it anytime.",
+    "@removeTopicConfirm": {
+        "placeholders": {
+            "topic": {
+                "type": "String"
+            }
+        }
+    },
+    "deactivate": "Deactivate",
+    "topicDeactivated": "{topic} deactivated",
+    "@topicDeactivated": {
+        "placeholders": {
+            "topic": {
+                "type": "String"
+            }
+        }
+    },
+    "maybeLater": "Maybe Later",
+    "startLearning": "Start Learning",
+    "chooseExperience": "Choose the learning experience that fits your goals best.",
+    "soloJourney": "Solo Journey",
+    "soloJourneySubtitle": "Master the fundamentals at your own speed.",
+    "groupChallenge": "Group Challenge",
+    "groupChallengeSubtitle": "Collaborate and compete with other learners.",
+    "addedToGroupStudy": "{topic} added to Group Study!",
+    "@addedToGroupStudy": {
+        "placeholders": {
+            "topic": {
+                "type": "String"
+            }
+        }
+    },
+    "fullImmersion": "Full Immersion",
+    "fullImmersionSubtitle": "The most effective way. Includes Solo + Group.",
+    "notNow": "Not Now",
+    "recommended": "Recommended",
+    "missedTopics": "Missed Topics",
+    "missedMessages": "Missed Messages",
+    "newTopic": "Add Topic",
+    "alreadyStudying": "You are already studying",
+    "howToProceed": "How would you like to proceed?",
+    "shoppingGroceriesTitle": "Shopping & Groceries",
+    "shoppingGroceriesSubtitle": "Asking for prices, common items.",
+    "restaurantDiningTitle": "Restaurant & Dining",
+    "restaurantDiningSubtitle": "Ordering food, talking to staff.",
+    "drivingTrafficTitle": "Driving & Traffic",
+    "drivingTrafficSubtitle": "Driving vehicle while obeying traffic signs.",
+    "atAirportTitle": "At the Airport",
+    "atAirportSubtitle": "Checking in, boarding, customs.",
+    "weddingsEventsTitle": "Weddings & Events",
+    "weddingsEventsSubtitle": "Attending weddings, parties and events.",
+    "meetingNewPeopleTitle": "Meeting New People",
+    "meetingNewPeopleSubtitle": "Introductions, greetings, small talk.",
+    "bankingFinanceTitle": "Banking & Finance",
+    "bankingFinanceSubtitle": "Money market, checking, credit & debit",
+    "insuranceServicesTitle": "Insurance & Services",
+    "insuranceServicesSubtitle": "Insurance policies and premiums",
+    "healthFitnessTitle": "Health & Fitness",
+    "healthFitnessSubtitle": "Medical appointments, exercise routines",
+    "emergencyServicesTitle": "Emergency Services",
+    "emergencyServicesSubtitle": "Ambulance, fire, police",
+    "familyFriendsTitle": "Family & Friends",
+    "familyFriendsSubtitle": "Describe your loved ones",
+    "foodDiningTitle": "Food & Dining",
+    "foodDiningSubtitle": "Order your favorite meal",
+    "greetingsMannersTitle": "Greetings & Manners",
+    "greetingsMannersSubtitle": "Learn how to say hello",
+    "schoolEducationTitle": "School & Education",
+    "schoolEducationSubtitle": "Education, going to school & learning",
+    "travelDirectionsTitle": "Travel & Directions",
+    "travelDirectionsSubtitle": "Ask for directions",
+    "noLearningTopics": "No learning topics available.",
+    "premium": "PREMIUM",
+    "welcomeBackGreeting": "Welcome Back,",
+    "upgradeNow": "Upgrade Now",
+    "freeUserTopicLimit": "Free users can only use default topics. Upgrade to create your own custom learning topics and unlock the full potential of LinguaLeap!",
+    "profileTitle": "Profile",
+    "userNotFound": "User profile not found.",
+    "progressTowardsNextLevel": "{percentage}% towards next level",
+    "@progressTowardsNextLevel": {
+        "placeholders": {
+            "percentage": {
+                "type": "int"
+            }
+        }
+    },
+    "strength": "Strength",
+    "learning": "Learning",
+    "noLanguagesSelected": "No languages selected",
+    "signOut": "Sign Out",
+    "signingOut": "Signing out...",
+    "bio": "Bio",
+    "bioPlaceholder": "Tell the community about yourself...",
+    "editBio": "Edit Bio",
+    "saveBio": "Save Bio",
+    "bioLimitError": "About section cannot exceed 150 characters",
+    "bioUpdateSuccess": "Bio updated successfully",
+    "profilePictureUpdateSuccess": "Profile picture updated!",
+    "profilePictureUpdateError": "Failed to update picture: {error}",
+    "@profilePictureUpdateError": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "location": "Location",
+    "noLocationSet": "No location set",
+    "locationMatchmakingPrompt": "Set your location to appear in matchmaking",
+    "locationUpdateSuccess": "Location updated to {country}",
+    "@locationUpdateSuccess": {
+        "placeholders": {
+            "country": {
+                "type": "String"
+            }
+        }
+    },
+    "locationGpsError": "Could not determine location. Please check your GPS settings.",
+    "settingsTitle": "Settings",
+    "themeMode": "Theme Mode",
+    "lightTheme": "Light theme",
+    "darkTheme": "Dark theme",
+    "languageLevel": "Language Level",
+    "notSet": "Not Set",
+    "editLearningLanguages": "Edit Learning Languages",
+    "noLanguagesSelectedYet": "No languages selected yet.",
+    "dailyReminders": "Daily Learning Reminders",
+    "dailyRemindersSubtitle": "Get daily practice sentences for your topics",
+    "dailyRemindersEnabled": "Daily reminders enabled",
+    "dailyRemindersDisabled": "Daily reminders disabled",
+    "locationDiscoverability": "Location Discoverability",
+    "locationDiscoverabilitySubtitle": "Allow others to see your location in Match Web",
+    "locationDiscoverabilityEnabled": "Location discoverability enabled",
+    "locationDiscoverabilityDisabled": "Location discoverability disabled",
+    "deactivateAccount": "Deactivate Account",
+    "deactivateAccountConfirm": "Are you sure? This action is permanent and you will not be able to log back into your account.",
+    "deactivatingAccount": "Deactivating account...",
+    "deactivateAccountError": "Failed to deactivate: {error}",
+    "@deactivateAccountError": {
+        "placeholders": {
+            "error": {
+                "type": "String"
+            }
+        }
+    },
+    "levelLockedUpgradePrompt": "Higher levels are locked. Upgrade to Premium to change your difficulty!",
+    "languageLevelUpdated": "Language level updated to {strength}",
+    "@languageLevelUpdated": {
+        "placeholders": {
+            "strength": {
+                "type": "String"
+            }
+        }
+    },
+    "myGroups": "My Groups",
+    "joinGroup": "Join a Group",
+    "join": "Join",
+    "enterGroupCode": "Enter Group Code",
+    "joinGroupSuccess": "Successfully joined group!",
+    "noGroupsJoined": "You are not in any groups yet.\nCreate one to get started!",
+    "newGroup": "NEW GROUP",
+    "pendingInvitations": "Pending Invitations ({count})",
+    "@pendingInvitations": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "languageLabelWithParam": "Language: {language}",
+    "@languageLabelWithParam": {
+        "placeholders": {
+            "language": {
+                "type": "String"
+            }
+        }
+    },
+    "decline": "Decline",
+    "accept": "Accept",
+    "joinedGroupSuccess": "Joined group successfully!",
+    "inviteToGroup": "Invite to {groupName}",
+    "@inviteToGroup": {
+        "placeholders": {
+            "groupName": {
+                "type": "String"
+            }
+        }
+    },
+    "searchByPlaceholder": "Search by name or email...",
+    "typeToFindUsers": "Type to find users",
+    "noUsersMatched": "No users matched your search",
+    "invite": "Invite",
+    "invitationSent": "Invitation sent to {displayName}!",
+    "@invitationSent": {
+        "placeholders": {
+            "displayName": {
+                "type": "String"
+            }
+        }
+    },
+    "membersOfGroup": "Members of {groupName}",
+    "@membersOfGroup": {
+        "placeholders": {
+            "groupName": {
+                "type": "String"
+            }
+        }
+    },
+    "creator": "Creator",
+    "member": "Member",
+    "removeMember": "Remove Member?",
+    "removeMemberConfirm": "Are you sure you want to remove {displayName} from this group?",
+    "@removeMemberConfirm": {
+        "placeholders": {
+            "displayName": {
+                "type": "String"
+            }
+        }
+    },
+    "remove": "Remove",
+    "memberRemoved": "{displayName} removed.",
+    "@memberRemoved": {
+        "placeholders": {
+            "displayName": {
+                "type": "String"
+            }
+        }
+    },
+    "leaveGroup": "Leave Group?",
+    "leaveGroupConfirm": "Are you sure you want to leave \"{groupName}\"?",
+    "@leaveGroupConfirm": {
+        "placeholders": {
+            "groupName": {
+                "type": "String"
+            }
+        }
+    },
+    "leave": "Leave",
+    "leftGroupSuccess": "You left the group.",
+    "deleteGroup": "Delete Group?",
+    "deleteGroupConfirm": "Are you sure you want to permanently delete \"{groupName}\"? This action cannot be undone.",
+    "@deleteGroupConfirm": {
+        "placeholders": {
+            "groupName": {
+                "type": "String"
+            }
+        }
+    },
+    "delete": "Delete",
+    "deleteGroupSuccess": "Group deleted successfully.",
+    "groupCodeLabel": "Code: {code}",
+    "@groupCodeLabel": {
+        "placeholders": {
+            "code": {
+                "type": "String"
+            }
+        }
+    },
+    "codeCopied": "Code copied to clipboard!",
+    "manageMembers": "Manage Members",
+    "deleteGroupMenu": "Delete Group",
+    "leaveGroupMenu": "Leave Group",
+    "memberCount": "{count}/{max} members",
+    "@memberCount": {
+        "placeholders": {
+            "count": {
+                "type": "int"
+            },
+            "max": {
+                "type": "int"
+            }
+        }
+    },
+    "freeUserGroupLimit": "Free users can only create one group. Upgrade to create unlimited groups!",
+    "createGroup": "Create a New Group",
+    "groupNamePlaceholder": "Group Name e.g., French Group",
+    "selectLanguagePlaceholder": "Select a Language",
+    "groupCreateSuccess": "Group created successfully!",
+    "pleaseSelectLanguage": "Please select a language.",
+    "groupNameSuffixError": "Name must end with ' Group' (e.g., 'Spanish Group').",
+    "languageMismatchError": "Name mismatch with a supported language",
+    "groupNamePrefixError": "Name must start with a supported language (e.g., 'French Group').",
+    "groupMottoLabel": "Group Motto",
+    "groupMottoPlaceholder": "e.g. Learning Spanish is fun",
+    "groupMottoLimitError": "Motto cannot exceed 25 characters",
+    "joinLinguaLeap": "Join LinguaLeap",
+    "joinSubtitle": "Create an account to start your journey.",
+    "fullNamePlaceholder": "Full Name / Username",
+    "usernameRequired": "Username is required",
+    "usernameTaken": "Username already taken",
+    "emailRequired": "Email is required",
+    "invalidEmail": "Invalid email address",
+    "emailExists": "Email already exists",
+    "passwordRequired": "Password is required",
+    "passwordMinLength": "Password must be at least 6 characters",
+    "passwordsDoNotMatch": "Passwords do not match",
+    "registrationSuccessMessage": "Congratulations! You have successfully registered.\nClick Ok to continue",
+    "createAccountButton": "CREATE ACCOUNT",
+    "joinWith": "Join with:",
+    "alreadyHaveAccount": "Already have an account? ",
+    "logIn": "Log In",
+    "errorTitle": "Error",
+    "messageTitle": "Message",
+    "opponentDeclined": "Opponent declined to match at this time. Try again later.",
+    "globalMatchInvite": "Global Match Invitation!",
+    "globalMatchChallengeDetails": "{inviterName} challenged you to a {strength} match on \"{topic}\" in {language}!",
+    "@globalMatchChallengeDetails": {
+        "placeholders": {
+            "inviterName": { "type": "String" },
+            "strength": { "type": "String" },
+            "topic": { "type": "String" },
+            "language": { "type": "String" }
+        }
+    },
+    "acceptChallenge": "Accept Challenge",
+    "globalMatchAwaiting": "Global Match Awaiting",
+    "globalMatchAwaitingSubtitle": "Play with someone at your level in {language}.",
+    "@globalMatchAwaitingSubtitle": {
+        "placeholders": {
+            "language": { "type": "String" }
+        }
+    },
+    "voiceGameReady": "Voice Game Ready!",
+    "voiceGameReadySubtitle": "Your group members have started a match. Jump in now to earn points!",
+    "joinMatch": "Join Match",
+    "friendlyMatchAwaiting": "Friendly Match Awaiting",
+    "friendlyMatchAwaitingSubtitle": "Earn +10 points for each correct phrase.",
+    "startingGame": "Starting game...",
+    "startGameDialogDescription": "Select a topic, lesson, and choose who you want to play with from your group.",
+    "topicLabel": "Topic",
+    "lessonLabel": "Lesson",
+    "selectDifficulty": "Select difficulty",
+    "selectFriendlyPlayers": "Select For Friendly Players (2-5)",
+    "liveInChat": "Live in Chat",
+    "away": "Away",
+    "findMatch": "FIND MATCH",
+    "friendly": "FRIENDLY",
+    "errorSelectTopicStrength": "Please select a topic and strength.",
+    "errorSelectTopicLessonStrength": "Please select a topic, lesson, and strength.",
+    "errorSelectAtLeastTwoPlayers": "Select at least 2 players to start.",
+    "voiceGameRulesTitle": "Voice Game Rules",
+    "voiceGameRulesDescription": "Please review the game rules and scoring details below.",
+    "gotIt": "Got it!",
+    "findMatchRuleTitle": "Find Match",
+    "findMatchRuleDescription": "Challenge random opponents globally who are at your same level and studying the same topic.",
+    "friendlyRuleTitle": "Friendly",
+    "friendlyRuleDescription": "Play directly with selected members from your current group.",
+    "scoringRuleTitle": "Scoring",
+    "scoringRuleDescription": "Earn +10 points for every correct phonetic match or accurate translation validated by AI.",
+    "turnsRuleTitle": "Turns",
+    "turnsRuleDescription": "Players take turns to speak. Tap 'START TURN' and hold the microphone button while speaking until transcribed words appear for AI evaluation.",
+    "prerequisiteRuleTitle": "Prerequisite",
+    "prerequisiteRuleDescription": "We recommend completing the \"Learning Track\" lessons for a topic before playing to ensure you have the required vocabulary.",
+    "difficultyRuleTitle": "Difficulty",
+    "difficultyRuleDescription": "Game prompts are automatically set based on your current Language Strength (Beginner, Intermediate, or Pro).",
+    "fairplayRuleTitle": "Fairplay",
+    "fairplayRuleDescription": "To keep the game fun and effective, avoid using external translation tools or dictionaries during play.",
+    "cancellationRuleTitle": "Cancellation",
+    "cancellationRuleDescription": "You can decline or cancel match invites at any time. Cancelling an active session ends the game for all players.",
+    "chatTitle": "Chat",
+    "liveNow": "Live Now:",
+    "severalTyping": "Several people are typing...",
+    "oneTyping": "{name} is typing...",
+    "@oneTyping": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "twoTyping": "{name1} and {name2} are typing...",
+    "@twoTyping": {
+        "placeholders": {
+            "name1": { "type": "String" },
+            "name2": { "type": "String" }
+        }
+    },
+    "typeMessagePlaceholder": "Type a message...",
+    "replyingTo": "Replying to {name}",
+    "@replyingTo": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "translationInstruction": "tap chat once to see translation. \ndouble tap to close translation",
+    "editMessageTitle": "Edit Message",
+    "editMessagePlaceholder": "Edit your message...",
+    "save": "Save",
+    "cannotSave": "Cannot Save",
+    "messageEmptyError": "Message cannot be empty.",
+    "speak": "Speak",
+    "reply": "Reply",
+    "edit": "Edit",
+    "copy": "Copy",
+    "delete": "Delete",
+    "translating": "Translating...",
+    "unknownUser": "Unknown User",
+    "originalSender": "Original Sender",
+    "checking": "checking...",
+    "edited": "(edited)",
+    "gameCancelled": "Game Cancelled. Returning to chat...",
+    "initializingContent": "Initializing game content...",
+    "yourTurn": "Your Turn!",
+    "waitingForPlayer": "Waiting for Player {index}...",
+    "@waitingForPlayer": {
+        "placeholders": {
+            "index": { "type": "int" }
+        }
+    },
+    "translateToLanguage": "Translate to {language}:",
+    "@translateToLanguage": {
+        "placeholders": {
+            "language": { "type": "String" }
+        }
+    },
+    "listening": "Listening...",
+    "analyzing": "Analyzing...",
+    "correct": "CORRECT!",
+    "incorrect": "INCORRECT",
+    "pointsAdded": "+10 Points",
+    "congratulations": "CONGRATULATIONS!",
+    "gameOver": "GAME OVER",
+    "itsADraw": "IT'S A DRAW!",
+    "winnerAnnounce": "{winnerNames} WINS!",
+    "@winnerAnnounce": {
+        "placeholders": {
+            "winnerNames": { "type": "String" }
+        }
+    },
+    "player": "Player",
+    "backToChat": "BACK TO CHAT",
+    "playAgain": "PLAY AGAIN",
+    "microphonePermission": "Microphone Permission",
+    "micPermissionDetailed": "Microphone permission is required to play the voice game. Please enable it in your device settings.",
+    "openSettings": "Open Settings",
+    "micPermissionRequired": "Microphone permission is required to play the voice game.",
+    "speechNotEnabled": "Speech not enabled or already listening.",
+    "micAlreadyActive": "Microphone already active.",
+    "speechInitFailed": "Speech recognition initialization failed or was not allowed.",
+    "gameSessionEnded": "Game Session Ended",
+    "gameSessionEndedDescription": "This game session has been cancelled or closed by a player.",
+    "findNewMatch": "Find New Match",
+    "endGame": "End Game?",
+    "endGameConfirm": "Are you sure you want to cancel this active game?",
+    "keepPlaying": "Keep Playing",
+    "cancelGame": "Cancel Game",
+    "playerLeftGame": "{name} has left the game.",
+    "@playerLeftGame": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "questionCountIndicator": "Question {count} of 10",
+    "@questionCountIndicator": {
+        "placeholders": {
+            "count": { "type": "int" }
+        }
+    },
+    "globalMatchmakingTitle": "Global Matchmaking",
+    "opponentFound": "Opponent Found!",
+    "challengeReceived": "Challenge Received!",
+    "waitingForResponse": "Waiting for Response...",
+    "waitingForOpponentToAccept": "Waiting for {name} to accept...",
+    "@waitingForOpponentToAccept": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "opponentWaitingForYou": "{name} is waiting for you...",
+    "@opponentWaitingForYou": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "you": "You",
+    "opponent": "Opponent",
+    "lookingForPartners": "Looking for {strength} partners\nin {language}...",
+    "@lookingForPartners": {
+        "placeholders": {
+            "strength": { "type": "String" },
+            "language": { "type": "String" }
+        }
+    },
+    "indexRequiredError": "Index required. Please check your console for the link.",
+    "connectionIssueRetrying": "Connection issue. Retrying...",
+    "invitationSentTo": "Invitation sent to {name}!",
+    "@invitationSentTo": {
+        "placeholders": {
+            "name": { "type": "String" }
+        }
+    },
+    "failedToSendInvitation": "Failed to send invitation.",
+    "matchAccepted": "MATCH ACCEPTED!",
+    "preparingGame": "Preparing game...",
+    "tapProfileToInvite": "Tap a profile in the web to invite them.",
+    "matchmakingTopicFooter": "Topic: {topic} • {strength}",
+    "@matchmakingTopicFooter": {
+        "placeholders": {
+            "topic": { "type": "String" },
+            "strength": { "type": "String" }
+        }
+    },
+    "forgotPasswordTitle": "Forgot Password?",
+    "forgotPasswordDescription": "Don't worry! Enter your email below to receive a password reset link.",
+    "sendResetLink": "SEND RESET LINK",
+    "backToLogin": "‹ Back to Login",
+    "userProfileTitle": "User Profile",
+    "about": "About",
+    "noBioYet": "This user hasn't written a bio yet.",
+    "loading": "Loading...",
+    "dismiss": "Dismiss",
+    "selectLanguageForContent": "Select a language for content generation.",
+    "setLanguageLevelPrompt": "Please set your language level from your profile first.",
+    "generatingQuestions": "Generating fresh questions...",
+    "noQuestionsYet": "No Questions Yet",
+    "noQuestionsFoundDescription": "We couldn't find any questions for your current level. Click below to generate fresh content!",
+    "generateContent": "GENERATE CONTENT",
+    "questionProgress": "QUESTION {index} OF {total}",
+    "@questionProgress": {
+        "placeholders": {
+            "index": { "type": "int" },
+            "total": { "type": "int" }
+        }
+    },
+    "continueLabel": "CONTINUE",
+    "checkAnswer": "CHECK ANSWER",
+    "gotItLabel": "GOT IT",
+    "correctAnswerLabel": "Correct answer: {answer}",
+    "@correctAnswerLabel": {
+        "placeholders": {
+            "answer": { "type": "String" }
+        }
+    },
+    "resumeQuizDescription": "We saved your progress for {lesson}. Would you like to continue or start over?",
+    "@resumeQuizDescription": {
+        "placeholders": {
+            "lesson": { "type": "String" }
+        }
+    },
+    "continueQuiz": "CONTINUE QUIZ",
+    "startOver": "START OVER",
+    "levelUpSuccess": "You just leveled up your skills!",
+    "accuracy": "ACCURACY",
+    "points": "POINTS",
+    "onboardingTitle1": "Learn Your Way",
+    "onboardingDesc1": "Master new languages with interactive solo quizzes and personalized lesson plans.",
+    "onboardingTitle2": "Learn Together",
+    "onboardingDesc2": "Create or join language groups to practice with friends and learn from each other in real-time.",
+    "onboardingTitle3": "Play & Progress",
+    "onboardingDesc3": "Challenge your friends in AI-powered voice games and watch your language strength grow!",
+    "skip": "SKIP",
+    "done": "DONE",
+    "next": "NEXT",
+    "home": "Home",
+    "groups": "Groups",
+    "profile": "Profile",
+    "createNewTopic": "Create New Topic",
+    "topicNameLabel": "Topic Name",
+    "learningGoalLabel": "Learning Goal",
+    "learningGoalHint": "e.g. Master office small talk",
+    "customLearning": "Custom Learning",
+    "customLearningSubtitle": "Enter a subject you want to master, or select one of our verified suggestions below.",
+    "topicNameHint": "e.g., Business Coffee Talk",
+    "exploreSuggestions": "EXPLORE SUGGESTIONS",
+    "searchTopics": "Search topics...",
+    "createTopicButton": "CREATE TOPIC",
+    "pleaseEnterTopicName": "Please enter a topic name.",
+    "pleaseEnterLearningGoal": "Please enter a learning goal.",
+    "learningGoalTooLong": "Learning goal must not exceed 50 characters.",
+    "topicCreatedSuccess": "Topic '{topic}' created successfully!",
+    "@topicCreatedSuccess": {
+        "placeholders": {
+            "topic": { "type": "String" }
+        }
+    },
+    "failedToCreateTopic": "Failed to create topic.",
+    "topicSelected": "'{topic}' selected!",
+    "@topicSelected": {
+        "placeholders": {
+            "topic": { "type": "String" }
+        }
+    },
+    "alreadyStudyingTopic": "You are already studying '{topic}'. How would you like to proceed?",
+    "@alreadyStudyingTopic": {
+        "placeholders": {
+            "topic": { "type": "String" }
+        }
+    },
+    "notifications": "Notifications",
+    "markAllAsRead": "Mark all as read",
+    "noNotificationsYet": "No notifications yet",
+    "noMissedTopics": "No missed topics",
+    "today": "Today",
+    "yesterday": "Yesterday",
+    "newMessage": "New Message",
+    "groupInvitation": "Group Invitation",
+    "gameChallenge": "Game Challenge",
+    "dailyPractice": "Daily Practice",
+    "systemAlert": "System Alert",
+    "dailyLife": "Daily Life",
+    "travel": "Travel",
+    "social": "Social",
+    "finance": "Finance",
+    "health": "Health",
+    "noTopicsFound": "No topics found yet",
+    "couldNotSaveMessage": "Could not save message: {error}",
+    "@couldNotSaveMessage": {
+        "placeholders": {
+            "error": { "type": "String" }
+        }
+    },
+    "copiedToClipboard": "Copied to clipboard!",
+    "goPremium": "Go Premium",
+    "billingUnavailable": "Billing services are currently unavailable. Please ensure you have added your RevenueCat API keys in purchase_service.dart.",
+    "purchaseStatus": "Purchase Status",
+    "purchaseSuccessful": "Purchase successful!",
+    "selectLanguages": "Select Languages",
+    "languagesUpdated": "Languages updated successfully!",
+    "languageAdded": "'{language}' added",
+    "@languageAdded": {
+        "placeholders": {
+            "language": { "type": "String" }
+        }
+    },
+    "languageRemoved": "'{language}' removed",
+    "@languageRemoved": {
+        "placeholders": {
+            "language": { "type": "String" }
+        }
+    },
+    "errorLoadingGameState": "Error loading game state.",
+    "proceedToTopic": "Proceed To Topic",
+    "noLessonsAvailable": "No lessons available for this topic yet. Click the above refresh button to generate content.",
+    "proceedToQuiz": "proceed to quiz",
+    "proceedToClass": "proceed to class",
+    "lessonClassTitle": "Learning Class",
+    "studyMode": "Study Mode",
+    "practiceMode": "Practice Mode",
+    "tapToListen": "Tap to listen",
+    "showTranslation": "Show Translation",
+    "hideTranslation": "Hide Translation",
+    "nextPhrase": "Next Phrase",
+    "previousPhrase": "Previous Phrase",
+    "completeClass": "Complete Class",
+    "classCompleted": "Class Completed!",
+    "classCompletedDesc": "You've mastered the key phrases for this lesson. Ready for the quiz?",
+    "feedbackLegendary": "Legendary! 🏆",
+    "feedbackSpotOn": "Spot on! 🎯",
+    "feedbackBrilliant": "Brilliant! ✨",
+    "feedbackPerfect": "Perfect! ⭐",
+    "feedbackKeepItUp": "Keep it up! 💪",
+    "feedbackNotQuite": "Not quite... 😕",
+    "feedbackOops": "Oops! 🛑",
+    "feedbackAlmostThere": "Almost there! 🤏",
+    "feedbackKeepGoing": "Keep going! 🔄",
+    "feedbackToughOne": "Tough one! 🧠",
+    "feedbackExcellent": "Excellent! ⭐",
+    "feedbackGreatJob": "Great Job! 👍",
+    "feedbackKeepPracticing": "Keep Practicing! 📚",
+    "feedbackNiceEffort": "Nice Effort! 🌈",
+    "knownLanguageWarningTitle": "Language Warning",
+    "knownLanguageWarningDescription": "The selected language is your known language. Do you want to proceed and still generate content?",
+    "knownLanguageWarningEditDescription": "The selected language is your known language. Do you want to proceed and still add it?",
+    "proceed": "Proceed",
+    "noLearningLanguageTitle": "Learning Language Required",
+    "noLearningLanguageMessage": "You must select at least one learning language to proceed. Please go to settings to choose your languages.",
+    "goToSettings": "Go to Settings",
+    "reviewPronunciation": "Review Pronunciation",
+    "turnTimedOut": "Turn timed out!",
+    "freeUserJoinLimit": "Free users can only join one group. Upgrade for unlimited access!",
+    "freeUserAcceptLimit": "Free users can only join one group. Upgrade to accept more invites!",
+    "invitedUserGroupLimit": "This user is already in a group and cannot be invited (Free Tier limit).",
+    "retryInitialization": "RETRY INITIALIZATION",
+    "waitingForHost": "Waiting for host to start...",
+    "holdToStartTurn": "Hold the mic to start your turn!",
+    "waitingForDuration": "You've been waiting for {duration}",
+    "@waitingForDuration": {
+        "placeholders": {
+            "duration": { "type": "String" }
+        }
+    },
+    "keptOpponentWaiting": "You've kept your opponent waiting for {duration}",
+    "@keptOpponentWaiting": {
+        "placeholders": {
+            "duration": { "type": "String" }
+        }
+    },
+    "opponentTranslating": "Your opponent is translating..."
+}

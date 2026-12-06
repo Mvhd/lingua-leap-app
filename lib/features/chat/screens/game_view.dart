@@ -17,7 +17,7 @@ import 'package:record/record.dart';
 import 'package:audioplayers/audioplayers.dart';
 import '../../../l10n/app_localizations.dart';
 import 'package:lingua_leap/models/language_strength.dart';
-
+import 'package:lingua_leap/services/tts_service.dart';
 import '../../../services/language_service.dart';
 
 class GameView extends StatefulWidget {
@@ -42,6 +42,8 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
   final GameService _gameService = GameService();
   final String? _currentUserId = FirebaseAuth.instance.currentUser?.uid;
   final UserService _userService = UserService();
+  final LanguageService _languageService = LanguageService();
+  late final TextToSpeechService _ttsService = TextToSpeechService(languageService: _languageService);
   final SpeechToText _speechToText = SpeechToText();
   final AudioRecorder _audioRecorder = AudioRecorder();
   final AudioPlayer _audioPlayer = AudioPlayer();
@@ -66,7 +68,6 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
 
   // Preview Mode state
   bool _isPreviewMode = false;
-  String? _tempAudioPath;
   bool _isPlaying = false;
 
 
@@ -134,6 +135,11 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
         .getGameStateStream(widget.groupId, widget.gameId)
         .listen((game) {
       _handleTimerSync(game);
+      _loadPlayerProfiles(game.players);
+
+      if (game.currentPrompt.isEmpty && game.players.isNotEmpty && game.players.first == _currentUserId) {
+        _gameService.initializeMatchmadeGame(game);
+      }
       
       if (_lastPlayerIds != null) {
         final leftIds = _lastPlayerIds!.where((id) => !game.players.contains(id)).toList();
@@ -275,7 +281,10 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
           },
           onError: (errorNotification) {
             debugPrint("SPEECH ERROR: ${errorNotification.errorMsg}");
-            if (mounted) {
+            // Ignore transient speech recognition errors so listening is not prematurely killed
+            if (mounted && 
+                errorNotification.errorMsg != "error_no_match" && 
+                errorNotification.errorMsg != "error_speech_timeout") {
               setState(() {
                 _isListening = false;
                 _animationController.stop();
@@ -408,7 +417,7 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
     }
     
     // Give speech_to_text time to process and deliver the final result callback
-    await Future.delayed(const Duration(milliseconds: 250));
+    await Future.delayed(const Duration(milliseconds: 300));
 
     if (mounted) {
       setState(() {
@@ -427,8 +436,10 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
   }
 
   void _playRecording() async {
-    if (_tempAudioPath != null) {
-      await _audioPlayer.play(DeviceFileSource(_tempAudioPath!));
+    if (_lastWords.isNotEmpty) {
+      if (mounted) setState(() => _isPlaying = true);
+      await _ttsService.speak(_lastWords, widget.group.currentLanguage);
+      if (mounted) setState(() => _isPlaying = false);
     }
   }
 
@@ -682,16 +693,15 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
         final game = snapshot.data!;
         if (game.status == GameStatus.finished) return _buildCelebrationScreen(game);
         if (game.status == GameStatus.cancelled) {
-          WidgetsBinding.instance.addPostFrameCallback((_) => _showCancellationSheet());
+          if (!_cancellationSheetShown) {
+            WidgetsBinding.instance.addPostFrameCallback((_) {
+              if (mounted) _showCancellationSheet();
+            });
+          }
           return Center(child: Text(l10n.gameCancelled));
         }
         
         if (game.currentPrompt.isEmpty) {
-          // If we are the host, trigger initialization. 
-          if (game.players.isNotEmpty && game.players.first == _currentUserId) {
-             _gameService.initializeMatchmadeGame(game);
-          }
-          
           return Scaffold(
             backgroundColor: ShadTheme.of(context).colorScheme.background,
             body: Center(child: Column(
@@ -727,7 +737,6 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
         }
 
         final isMyTurn = game.currentPlayerId == _currentUserId;
-        _loadPlayerProfiles(game.players);
 
         return Scaffold(
           backgroundColor: ShadTheme.of(context).colorScheme.background,
@@ -1098,25 +1107,29 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
               }),
             ),
             GestureDetector(
+              behavior: HitTestBehavior.opaque,
               onTap: _playRecording,
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  Container(
-                    padding: const EdgeInsets.all(4),
-                    decoration: BoxDecoration(
-                      shape: BoxShape.circle,
-                      border: Border.all(color: AppTheme.accentColor.withValues(alpha: 0.2), width: 2),
+              child: Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Container(
+                      padding: const EdgeInsets.all(4),
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        border: Border.all(color: AppTheme.accentColor.withValues(alpha: 0.2), width: 2),
+                      ),
+                      child: CircleAvatar(
+                        radius: 28,
+                        backgroundColor: AppTheme.accentColor,
+                        child: Icon(_isPlaying ? LucideIcons.pause : LucideIcons.play, size: 24, color: Colors.white),
+                      ),
                     ),
-                    child: CircleAvatar(
-                      radius: 28,
-                      backgroundColor: AppTheme.accentColor,
-                      child: Icon(_isPlaying ? LucideIcons.pause : LucideIcons.play, size: 24, color: Colors.white),
-                    ),
-                  ),
-                  const SizedBox(height: 6),
-                  Text("PLAY", style: TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: AppTheme.accentColor)),
-                ],
+                    const SizedBox(height: 6),
+                    Text("PLAY", style: TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: AppTheme.accentColor)),
+                  ],
+                ),
               ),
             ),
             _buildActionItem(
@@ -1133,21 +1146,25 @@ class _GameViewState extends State<GameView> with SingleTickerProviderStateMixin
 
   Widget _buildActionItem({required IconData icon, required Color color, required String label, required VoidCallback onTap}) {
     return GestureDetector(
+      behavior: HitTestBehavior.opaque,
       onTap: onTap,
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          Container(
-            padding: const EdgeInsets.all(12),
-            decoration: BoxDecoration(
-              color: color.withValues(alpha: 0.1),
-              shape: BoxShape.circle,
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            Container(
+              padding: const EdgeInsets.all(12),
+              decoration: BoxDecoration(
+                color: color.withValues(alpha: 0.1),
+                shape: BoxShape.circle,
+              ),
+              child: Icon(icon, color: color, size: 24),
             ),
-            child: Icon(icon, color: color, size: 24),
-          ),
-          const SizedBox(height: 8),
-          Text(label, style: TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: color)),
-        ],
+            const SizedBox(height: 8),
+            Text(label, style: TextStyle(fontSize: 10, fontWeight: FontWeight.w900, color: color)),
+          ],
+        ),
       ),
     );
   }

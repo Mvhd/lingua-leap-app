@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "5665096678",
+    "project_id": "lingua-leap-dd0a5",
+    "storage_bucket": "lingua-leap-dd0a5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:5665096678:android:123e44b5b386053dd24c27",
+        "android_client_info": {
+          "package_name": "ng.lingualeap.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "5665096678-rbc03ioa7d3v1pno9f65knkuhe36qm0d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "ng.lingualeap.app",
+            "certificate_hash": "def6cde546b36305bdcdfef435068a3be4a0eb11"
+          }
+        },
+        {
+          "client_id": "5665096678-vu5g25bpgvtr7pthhobop2u2tq9l4102.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAtXQiZvX-QRX-fXXOvAgTQGyaueMR2VsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "5665096678-vu5g25bpgvtr7pthhobop2u2tq9l4102.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "5665096678-ildcdqoddu1qd319stnm17oe7s4dedk4.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "ng.lingualeap.app"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

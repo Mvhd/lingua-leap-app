@@ -1,0 +1,71 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "lingua-leap-dd0a5",
+          "appId": "1:5665096678:android:123e44b5b386053dd24c27",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "lingua-leap-dd0a5",
+          "appId": "1:5665096678:ios:aa1283b461d2e54bd24c27",
+          "uploadDebugSymbols": false,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      },
+      "macos": {
+        "default": {
+          "projectId": "lingua-leap-dd0a5",
+          "appId": "1:5665096678:ios:aa1283b461d2e54bd24c27",
+          "uploadDebugSymbols": false,
+          "fileOutput": "macos/Runner/GoogleService-Info.plist"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "lingua-leap-dd0a5",
+          "configurations": {
+            "android": "1:5665096678:android:123e44b5b386053dd24c27",
+            "ios": "1:5665096678:ios:aa1283b461d2e54bd24c27",
+            "macos": "1:5665096678:ios:aa1283b461d2e54bd24c27",
+            "web": "1:5665096678:web:987b06cab40db87fd24c27",
+            "windows": "1:5665096678:web:7bb767b8131a7afbd24c27"
+          }
+        }
+      }
+    }
+  },
+  "functions": [
+    {
+      "source": "functions",
+      "codebase": "default",
+      "ignore": [
+        "node_modules",
+        ".git",
+        "firebase-debug.log",
+        "firebase-debug.*.log",
+        "*.local"
+      ],
+      "predeploy": [
+        "npm --prefix \"$RESOURCE_DIR\" run build"
+      ]
+    }
+  ],
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

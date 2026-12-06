@@ -1,0 +1,1 @@
+enum LanguageStrength { beginner, intermediate, pro }
