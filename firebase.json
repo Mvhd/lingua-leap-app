@@ -71,7 +71,7 @@
   "apphosting": [
       {
         "backendId": "lingua-leap-app",
-        "rootDir": "/Users/charlybillion/Desktop/AndroidProject/lingua_leap",
+        "rootDir": "./lingua_leap",
         "ignore": [
           "node_modules",
           ".git"
